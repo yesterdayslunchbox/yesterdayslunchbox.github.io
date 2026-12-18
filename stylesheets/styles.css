@@ -263,7 +263,13 @@ a:active {
     width: 250px;
     font-size: 25px;
     border-radius: 6px;
-    margin-bottom: 3px;
+    padding-bottom: 0px;
+}
+
+.music-icon {
+    width: 25px;
+    height: auto;
+    justify-content: left;
 }
 
 /* MOBILE ADAPTATIONS */

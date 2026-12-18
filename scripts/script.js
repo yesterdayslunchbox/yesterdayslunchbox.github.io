@@ -14,7 +14,8 @@ insertBreakOnMobile();
 window.addEventListener('resize', insertBreakOnMobile);
 
 // Function to load posts dynamically
-const postList = ['be-still-out-now.html', 
+const postList = ['show-tickets.html',
+                  'be-still-out-now.html', 
                   'be-still-announcement.html', 
                   'wheres-the-music.html'];
 const postContainer = document.getElementById('posts');
